@@ -1,6 +1,18 @@
 hash-format = "sha256"
 
 [[files]]
+file = "LICENSE"
+hash = "bec1a836f8f055a710ac2324fcc08d1e19dcad073931aa3645b453cd7283b965"
+
+[[files]]
+file = "README.md"
+hash = "6af3bb8b16163ac4e641dec5818195abe79c3851497e16524cd0da71f2cb410e"
+
+[[files]]
+file = "icon.png"
+hash = "ba4940d718327c43827c26882eaa77a89d8d5e5fea5226188d59092d7d2d80ff"
+
+[[files]]
 file = "mods/asynclogger.pw.toml"
 hash = "2566ab3c597dc77177246c39b14677c9746e093fd52873c94c986c4acbce91fc"
 metafile = true
