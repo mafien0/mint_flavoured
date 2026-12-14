@@ -17,6 +17,8 @@
         packwiz
         git-lfs
         just
+
+        python3Packages.pillow
       ];
     };
   };
