@@ -1,13 +1,13 @@
 name = "Yas Zoom"
-filename = "yas-zoom-1.0.7.jar"
+filename = "yas-zoom-1.0.7+mc26.4.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/KYlfnkiO/versions/PxvioWhk/yas-zoom-1.0.7.jar"
+url = "https://cdn.modrinth.com/data/KYlfnkiO/versions/7bnWCQeg/yas-zoom-1.0.7%2Bmc26.4.jar"
 hash-format = "sha512"
-hash = "457812fe42d37361854b8f153307a3c9f48a547d059afad4fd7a912ec7b357fb5f4b0b5e00ee1f584119b7e618e8f697913f8e45260938d2dbe5001076cc99e5"
+hash = "a9bd00a0c4ebcf1144f22883cf6b287d0dc544c01330e3f65d8666ebe3319a7ca7cf201797007bbf76685cef0408f85c09e514fdd38d9b36c55fa4e535c83588"
 
 [update]
 [update.modrinth]
 mod-id = "KYlfnkiO"
-version = "PxvioWhk"
+version = "7bnWCQeg"

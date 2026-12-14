@@ -6,7 +6,7 @@ hash = "bec1a836f8f055a710ac2324fcc08d1e19dcad073931aa3645b453cd7283b965"
 
 [[files]]
 file = "README.md"
-hash = "6af3bb8b16163ac4e641dec5818195abe79c3851497e16524cd0da71f2cb410e"
+hash = "146b1c7688d5c7b33abb1bc0e037d1944e2aa2e2466c241ba11088329d0d8218"
 
 [[files]]
 file = "icon.png"
@@ -19,17 +19,17 @@ metafile = true
 
 [[files]]
 file = "mods/asyncparticles.pw.toml"
-hash = "71e599db488633bf793a3d2f3fe4244a51e764c9d5132863918774d53f286c63"
+hash = "27585c1a752b2121a59fab5154b8d9df7ed2c278a9637ee51dda1fad13b68d2e"
 metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "776163886f16a283c807b51dc8be1a544c90a4c7eec92a4cc435db71f339a5eb"
+hash = "b3bf063199b59d1ba40663f913944ecea0c06d0f51403685c75f86ea712a9e32"
 metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "885cef171cd554df294b04f3076575912e2e13724e0cc25f2b914240e1198a33"
+hash = "135b96f5bb7e6d001f9977fa055fcfa5bc28970f19e903d02c77acf924157ab8"
 metafile = true
 
 [[files]]
@@ -39,35 +39,35 @@ metafile = true
 
 [[files]]
 file = "mods/lithium.pw.toml"
-hash = "e261f22c7f691acd2d361877e7142f71060d14f3d4cac4110940137c20ce997a"
+hash = "f1e46c17501f2778faee7a9389988b46689fff6a969c392f41fe262b72e80b6a"
 metafile = true
 
 [[files]]
 file = "mods/modmenu.pw.toml"
-hash = "96af9f932b4186b74202536db0b44e96f77acf71f328a453bb1d6e7cea1c21b4"
+hash = "ab92f67f7856b449b003113775d0a20a0034878de506c0953689eebe1582926d"
 metafile = true
 
 [[files]]
 file = "mods/mouse-tweaks.pw.toml"
-hash = "d9f809b321cdd117600e45f92215c8e750ed0b65641c18d394bb4c111019581d"
+hash = "a9ce60f4fc38dd4fd81850cf6cd6dbd4edff9b4d412873baf46f137ced10a4ea"
 metafile = true
 
 [[files]]
 file = "mods/no-chat-reports.pw.toml"
-hash = "5703b6163c4d57419252536c5b9d59d28baf71d33474dff381f05e8229952fe4"
+hash = "5347db4dc1f95d3d38e37135f80e3fc60db67c661d828814008f56e9cbbff909"
 metafile = true
 
 [[files]]
 file = "mods/placeholder-api.pw.toml"
-hash = "4d3d2ad41a037af6f78e2a6c2908c4098bb0b5c03ad0d2711a0c0c6df5e7a172"
+hash = "1204fdfb029409f0d60bde5227fafea43d030d7b50dffa8abeea612d16198906"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "9d08adfca3cc3b396cf3492b07f83e01b4eeb704081d5b46904a64e0da80165d"
+hash = "5c0e98a448107ea40787cad89ca66320d493999b7a4820b2b2c1712f81074aed"
 metafile = true
 
 [[files]]
 file = "mods/yaszoom.pw.toml"
-hash = "6649a6b49fd04202032c63791e2b968ba4b515ba574efd37aa78a026d8c561fb"
+hash = "f914757626258ccd4d89c5c7ae257b49e8aed03ee026919f9c14c6ff6e46ed9d"
 metafile = true
