@@ -1,12 +1,12 @@
 name = "Mint Flavoured"
 author = "mafien0"
-version = "1.0.0"
+version = "1.0.1+26.4"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "5386ada70035451031d9c4c965eecdc58b169a22b7151be260bc51c921b34e83"
+hash = "9a3eab965fb1bc623d342a36eb7bceab8a40aa6fa1aa2a5ba999f124e43d3a7b"
 
 [versions]
 fabric = "0.20.1"
