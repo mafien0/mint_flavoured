@@ -16,6 +16,7 @@ Contains mostly optimization and library mods
 | Entity Culling | https://modrinth.com/mod/entityculling |
 | Fabric API | https://modrinth.com/mod/fabric-api |
 | Fabric Language Kotlin | https://modrinth.com/mod/fabric-language-kotlin |
+| Krypton | https://modrinth.com/mod/krypton |
 | Lithium | https://modrinth.com/mod/lithium |
 | Mod Menu | https://modrinth.com/mod/modmenu |
 | Mouse Tweaks | https://modrinth.com/mod/mouse-tweaks |
