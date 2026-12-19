@@ -38,6 +38,11 @@ hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
 metafile = true
 
 [[files]]
+file = "mods/krypton.pw.toml"
+hash = "c25f4520bb47c1d22457cda782050c373f1d33d08605720fdf711251890bd150"
+metafile = true
+
+[[files]]
 file = "mods/lithium.pw.toml"
 hash = "f1e46c17501f2778faee7a9389988b46689fff6a969c392f41fe262b72e80b6a"
 metafile = true
